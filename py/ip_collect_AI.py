@@ -12,6 +12,7 @@ URLS=[
     "https://raw.githubusercontent.com/NiREvil/vless/main/sub/country_proxies/03_proxies.txt",
     "https://raw.githubusercontent.com/exball/sing-box-config/Master/proxy-scaner/active-proxy-history.txt",
     "https://raw.githubusercontent.com/rxsweet/scan-proxyip/Master/proxy-scaner/active-proxy-history.txt",
+    "https://raw.githubusercontent.com/xgonce/Cloudflare_IP/refs/heads/main/result.csv",
     #"https://raw.githubusercontent.com/papapapapdelesia/Emilia/main/Data/alive.txt",
     #"https://zip.cm.edu.kg/all.txt"
 ]
