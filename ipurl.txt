@@ -1,5 +1,5 @@
-https://raw.githubusercontent.com/rxsweet/cfip/main/hk.txt@124.244.55.157:443
+https://raw.githubusercontent.com/rxsweet/cfip/main/hk.txt@47.239.4.246:443
 https://raw.githubusercontent.com/rxsweet/cfip/main/jp.txt@207.65.189.9:443
 https://raw.githubusercontent.com/rxsweet/cfip/main/kr.txt@123.111.169.70:443
-https://raw.githubusercontent.com/rxsweet/cfip/main/sg.txt@157.228.130.240:443
+https://raw.githubusercontent.com/rxsweet/cfip/main/sg.txt@8.219.195.31:443
 https://raw.githubusercontent.com/rxsweet/cfip/main/us.txt@172.117.126.136:443
